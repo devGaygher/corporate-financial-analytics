@@ -72,9 +72,20 @@ https://dados.cvm.gov.br/
 
 ## Status do Projeto
 
-Em desenvolvimento.
+## Status do projeto
 
-Etapa atual: configuração inicial e preparação para Data Profiling.
+🚧 Em desenvolvimento — temporariamente pausado.
+
+O profiling piloto das demonstrações financeiras foi
+concluído, com 1.744 registros analisados e 48
+validações contábeis aprovadas.
+
+A próxima etapa consiste na implementação das
+validações da DFC e na automatização do profiling
+histórico.
+
+Para consultar os resultados, decisões técnicas e
+pendências, acesse [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 ## Considerações
 
